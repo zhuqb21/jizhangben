@@ -19,7 +19,7 @@ WPS 表格风格越来越懂你的本地记账工具，数据只存本地。
 
 ## 购买
 
-爱发电：https://afdian.com/a/zhuqb21
+爱发电：https://afdian.com/a/hanker
 
 ## 技术栈
 
