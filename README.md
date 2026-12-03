@@ -1,5 +1,6 @@
 # jizhangben
-WPS 表格风格的本地记账工具，数据只存本地
+WPS 表格风格越来越懂你的本地记账工具，数据只存本地。
+我用了好几年的 Excel 记流水账，因为习惯了表格，总觉得市面上的记账 App 都太花哨、太重了，而且还得强制注册、上传数据。后来觉得每次手动敲日期和金额太麻烦，就自己写了这个工具。主打一个“双击就能改、一句话就能记”。没有商业团队，没有大数据分析，只有一个认真写出来的本地软件。它现在就是我最常用的记账本，顺手拿出来，看看有没有人需要。
 <img width="1280" height="800" alt="1280X1280" src="https://github.com/user-attachments/assets/98718d8e-2d5b-492d-ae7d-a67201c932a3" />
 - **表格化记账**：双击单元格直接编辑，像用 Excel 一样顺手
 <img width="1280" height="800" alt="1280X12801" src="https://github.com/user-attachments/assets/cc718fe6-e18a-4a75-b7f1-3f9c49093c47" />
